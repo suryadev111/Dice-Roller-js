@@ -1,1 +1,1 @@
-just a simple dice roller <3
+just a simple dice roller using js <3
